@@ -1,4 +1,4 @@
-# On Selection - Peasant or Ruffian (hp/dmg or +high damage)
+# On Selection - Peasant or Ruffian (hp/dmg or +high damage and starting gold)
 
 ## Level 3 Class Selection:
 Cavalryman -
