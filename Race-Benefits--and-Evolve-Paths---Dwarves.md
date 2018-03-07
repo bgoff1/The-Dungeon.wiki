@@ -11,6 +11,7 @@ Thunderer - +high attack, + low health, +spells
 
 Ulfserker - +(ultra?) high attack
 
+
 Level 5 Class:
 Fighter->Steelclad - +armor
 
@@ -24,6 +25,7 @@ Thunderer->Thunderguard - +spells
 
 Ulfserker->Berserker - +berserking, +regeneration
 
+
 Level 8 Class:
 Steelclad->Lord - +Spells
 
@@ -34,6 +36,7 @@ Runesmith->Runemaster - +spells
 Pathfinder->Explorer - +roguelike
 
 Thunderguard->Dragonguard - +fire breath? dragon-y things?
+
 
 Level 10 Class:
 Arcanister - +ultra high attack, +high hp, +ton of spells, +glyphs carved into weapons
