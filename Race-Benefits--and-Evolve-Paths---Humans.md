@@ -103,7 +103,7 @@ Trapper->Huntsman -
 
 Trapper->Ranger -
 
-##Level 10 Class Selection:
+## Level 10 Class Selection:
 Arch Mage->Great Mage -
 
 General->Grand Marshal -
