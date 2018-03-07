@@ -13,17 +13,26 @@ Ulfserker - +(ultra?) high attack
 
 Level 5 Class:
 Fighter->Steelclad - +armor
+
 Guardsman->Stalwart - +battle cry? protection spells?
+
 Runesmith - +high attack (magical), + medium health, + rune spells?
+
 Scout->Pathfinder - +speed?, +attack, +spells
+
 Thunderer->Thunderguard - +spells
+
 Ulfserker->Berserker - +berserking, +regeneration
 
 Level 8 Class:
 Steelclad->Lord - +Spells
+
 Stalwart->Sentinel - +retaliation?
+
 Runesmith->Runemaster - +spells
+
 Pathfinder->Explorer - +roguelike
+
 Thunderguard->Dragonguard - +fire breath? dragon-y things?
 
 Level 10 Class:
