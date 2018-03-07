@@ -50,3 +50,6 @@ Qanas->Hadaf -
 Qatif-al-nar->Tineen -
 
 Saree->Jawal -
+
+## Level 10 Class Selection:
+Shuja->Khalid -
