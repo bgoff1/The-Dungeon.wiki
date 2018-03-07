@@ -44,3 +44,6 @@ Rider->Outrider
 Druid->Shyde
 
 Sorceress->Enchantress
+
+## Level 10 Class Selection:
+Enchantress->Sylph
